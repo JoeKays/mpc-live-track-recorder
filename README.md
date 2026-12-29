@@ -4,6 +4,8 @@ An insert effect for Akai MPCs that records your tracks while the MPC plays: one
 moment. It works on tracks, submixes and returns, before the fader. On the MPC it is called **Track Rec**.
 It has nothing to do with the stem separation of the MPC.
 
+![The page of Track Rec on the MPC](docs/track-rec.png)
+
 ## How to use it
 
 1. Put `Track Rec` on **insert slot 4** of every track you want to record. The sound passes through unchanged.
