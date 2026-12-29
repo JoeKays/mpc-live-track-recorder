@@ -15,7 +15,7 @@ It has nothing to do with the stem separation of the MPC.
 The files are in `MPC Documents/Recordings` on the internal drive and have the names of the tracks. If the switch goes back to off by itself, nothing is
 armed or the files cannot be written.
 
-It works alone. The Live Mixer and the OXI E16 script of [mpc-oxi-e16](https://github.com/JoeKays/mpc-oxi-e16) can start it too, then the file
+It works alone. The Live Web Mixer and the OXI E16 script of [mpc-oxi-e16](https://github.com/JoeKays/mpc-oxi-e16) can start it too, then the file
 names also have the number of the track. To record the outputs instead, see
 [Live Output Recorder](https://github.com/JoeKays/mpc-live-output-recorder).
 

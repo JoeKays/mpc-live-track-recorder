@@ -28,7 +28,7 @@
 extern std::atomic<int> g_reg_ok, g_reg_fail;
 
 namespace trackmap {
-using namespace mpclib;
+using namespace livelib;
 
 // ---- live instances: AEffect -> registry id ----------------------------------------------------------
 struct Live { std::atomic<uint64_t> aeff{0}; std::atomic<int64_t> id{0}; };
@@ -239,7 +239,7 @@ extern "C" MPC_EXPORT int oxie16_meter_vst(void* L)
     unsigned char* func = lxFrame(L, kN);
     if (func == nullptr) return 0;
     int64_t cmd = 0, page = 0, vals[kN] = {};
-    if (!lxReadInt(func, 0, &cmd) || cmd != 10 || !lxReadInt(func, 1, &page)) return 0;     // 11 and up are in mpclib now
+    if (!lxReadInt(func, 0, &cmd) || cmd != 10 || !lxReadInt(func, 1, &page)) return 0;     // 11 and up are in livelib now
     trackmap::read((int)page, vals);
     for (int i = 0; i < kN; ++i)
         if (!lxWriteInt(func, i, vals[i])) return 0;
