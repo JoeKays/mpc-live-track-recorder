@@ -1,7 +1,7 @@
 # Live Track Recorder
 
-An insert effect for Akai MPCs that records your tracks while the MPC plays: one FLAC file (24 bit) per track, all starting in the same
-moment. It works on tracks, submixes and returns, before the fader. On the MPC it is called **Track Rec**.
+An insert effect for Akai MPCs that records your tracks **live, whether the MPC plays or is stopped**: one FLAC file (24 bit) per track, all
+starting in the same moment. So it also catches what you play or tweak without the sequencer. It works on tracks, submixes and returns, before the fader. On the MPC it is called **Track Rec**.
 It has nothing to do with the stem separation of the MPC.
 
 ![The page of Track Rec on the MPC](docs/track-rec.png)
@@ -10,7 +10,7 @@ It has nothing to do with the stem separation of the MPC.
 
 1. Put `Track Rec` on **insert slot 4** of every track you want to record. The sound passes through unchanged.
 2. Open any of them. The page says how many are ready, for example `5/6 tracks armed`. **Arm Track** leaves a track out.
-3. Switch on **Record Tracks** in any of the inserts and press Play. The same switch stops it.
+3. Switch on **Record Tracks** in any of the inserts. It records from that moment on, with or without Play. The same switch stops it.
 
 The files are in `MPC Documents/Recordings` on the internal drive and have the names of the tracks. If the switch goes back to off by itself, nothing is
 armed or the files cannot be written.
