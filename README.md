@@ -51,3 +51,8 @@ Up to v1.9.3 of mpc-oxi-e16 the insert was called OXIE16 Meter. Delete the folde
 `gh attestation verify <zip> --repo JoeKays/mpc-live-track-recorder` shows from which source.
 
 MIT license.
+
+## Not from Akai
+
+No software or firmware of Akai Professional or inMusic is in this repository. This project is not connected with Akai Professional or inMusic and not
+endorsed by them. Akai Professional and MPC are trademarks of inMusic Brands, Inc.
