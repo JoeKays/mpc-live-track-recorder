@@ -50,6 +50,8 @@ Up to v1.9.3 of mpc-oxi-e16 the insert was called OXIE16 Meter. Delete the folde
 `sh tests/run.sh` for the tests, `sh package.sh <version>` for the zip. The zips of the releases are built by GitHub Actions, and
 `gh attestation verify <zip> --repo JoeKays/mpc-live-track-recorder` shows from which source.
 
+The functions for your own controller script, and how the plugin finds its track: [docs/DEVELOPER.md](docs/DEVELOPER.md).
+
 MIT license.
 
 ## Not from Akai
