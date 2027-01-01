@@ -8,10 +8,8 @@ nothing on the drive. The sound passes through unchanged.
 ## Lua API (device script side)
 
 All calls follow the in-place integer-slot contract (caller passes INTEGER
-literals; results replace the argument slots) and RETURN THE SLOT COUNT:
-with `return 0` the Lua caller receives an empty result set, even though the
-slots were written (the 12.12.2026 "mi probe: read bad" lesson — meter.c's
-proven `out_nums(...) ? 16 : 0`):
+literals; results replace the argument slots). The number of results is the
+number of slots; no result at all means that the call was refused:
 
     local rd = package.loadlib("<plugin folder>/VST/live-track-recorder-arm64.so", "oxie16_meter_read")
     -- 82 int slots: [1]=magic 0x4F584D31, [2]=instance count, then per
